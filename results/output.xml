@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-06-15T12:07:23.668786" rpa="false" schemaversion="5">
+<suite id="s1" name="Python Robot Practice" source="C:\Python_Robot_Practice">
+<suite id="s1-s1" name="Sample" source="C:\Python_Robot_Practice\sample.robot">
+<test id="s1-s1-t1" name="My First Test" line="2">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hello Robot Framework</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-06-15T12:07:23.725969" elapsed="0.000593"/>
+</kw>
+<status status="PASS" start="2026-06-15T12:07:23.722051" elapsed="0.004813"/>
+</test>
+<status status="PASS" start="2026-06-15T12:07:23.714968" elapsed="0.016196"/>
+</suite>
+<status status="PASS" start="2026-06-15T12:07:23.673179" elapsed="0.066598"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Python Robot Practice" id="s1" pass="1" fail="0" skip="0">Python Robot Practice</stat>
+<stat name="Sample" id="s1-s1" pass="1" fail="0" skip="0">Python Robot Practice.Sample</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
